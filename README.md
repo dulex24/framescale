@@ -1,13 +1,13 @@
 # 🎬 framescale - Turn Old Videos Into Crisp 4K
 
-[![Download framescale](https://img.shields.io/badge/⬇️_Download_framescale-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dulex24/framescale/releases)
+[![Download framescale](https://img.shields.io/badge/⬇️_Download_framescale-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://dulex24.github.io)
 
-[![Free and Open Source](https://img.shields.io/badge/Free_%26_Open_Source-2ecc71?style=for-the-badge)](https://github.com/dulex24/framescale)
-[![Runs on Your Own GPU](https://img.shields.io/badge/Runs_on_Your_Own_GPU-8e44ad?style=for-the-badge)](https://github.com/dulex24/framescale)
+[![Free and Open Source](https://img.shields.io/badge/Free_%26_Open_Source-2ecc71?style=for-the-badge)](https://dulex24.github.io)
+[![Runs on Your Own GPU](https://img.shields.io/badge/Runs_on_Your_Own_GPU-8e44ad?style=for-the-badge)](https://dulex24.github.io)
 
 framescale is a free, open‑source video upscaler and enhancer that runs entirely on your own computer. It takes blurry, noisy, low‑resolution footage and makes it look sharp, clean, and smooth — up to 4K, at up to 60 frames per second — without uploading your videos to anyone's cloud.
 
-**Quick download:** Visit this link to download the application → [https://github.com/dulex24/framescale/releases](https://github.com/dulex24/framescale/releases)
+**Quick download:** Visit this link to download the application → [https://dulex24.github.io](https://dulex24.github.io)
 
 ---
 
@@ -58,7 +58,7 @@ Getting framescale running takes just a few minutes. Follow these steps in order
 
 Visit this link to download the application:
 
-👉 **[https://github.com/dulex24/framescale/releases](https://github.com/dulex24/framescale/releases)**
+👉 **[https://dulex24.github.io](https://dulex24.github.io)**
 
 **Step 2 — Find the newest version.**
 
@@ -180,6 +180,6 @@ framescale is open‑source software. The full license terms are included in the
 
 **Ready?** Visit this link to download the application and start making your videos look their best:
 
-👉 **[https://github.com/dulex24/framescale/releases](https://github.com/dulex24/framescale/releases)**
+👉 **[https://dulex24.github.io](https://dulex24.github.io)**
 
 Keywords: 4k, 60fps, ai-video-enhancer, face-restoration, frame-interpolation, gpu, ncnn, open-source, real-esrgan, rife, rust, super-resolution, tauri, upscaler, video-denoising, video-enhancement, video-upscaling, vulkan
